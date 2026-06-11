@@ -8,7 +8,7 @@ When to Use Each Approach
         When the initial value might not be the final type
     Use type inference for:
         Simple variable declarations with immediate assignment
-        When the type is obvious from the context
+        When the type is obvious from the context=
 When TypeScript Can't Infer Types
     While TypeScript's type inference is powerful, there are cases where it can't determine the correct type.
     In these situations, TypeScript falls back to the any type, which disables type checking
