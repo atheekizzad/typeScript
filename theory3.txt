@@ -1,0 +1,20 @@
+- Create a TypeScript project
+   * Initialize configuration
+        > npx tsc --init (Tells TypeScript: “Create a new tsconfig.json in this folder.”)
+        (TypeScript will create a file called "tsconfig.json")
+        > for global : tsc --init
+- tsConfig.json :
+{
+  "compilerOptions": {
+    "target": "es6",          // which JavaScript version to output
+    "module": "commonjs",     // module system
+    "outDir": "./dist",       // where compiled JS files go
+    "rootDir": "./src",       // where your TS files are
+    "strict": true            // enable strict type checks
+  },
+  "include": ["src/**/*"]      // which files to compile
+}        
+
+note - in the terminal // mkdir src (created src folder)
+
+

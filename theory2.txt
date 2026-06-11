@@ -1,0 +1,29 @@
+-TypeScript Compiler
+    * TypeScript code is transpiled (converted) into JavaScript using the TypeScript compiler (tsc).
+    * TypeScript (.ts) → tsc → JavaScript (.js)
+
+- Installing the Compiler
+
+    * TypeScript has an official compiler which can be installed through npm.
+    * install it in your project.
+            npm install typescript -D 
+            npm install typescript --save-dev
+    * install globally.
+            npm install -g typescript  (install globally)
+    (Note : npx comes with npm (Node.js package manager)
+        It lets you run commands from packages without installing them globally
+        It looks inside your project (node_modules) for the package and runs it)
+
+    * verify the compiler with (project wise)
+            npx tsc -v
+    * verify the compiler with (globally)
+            tsc -v
+    * Run the compiler (project wise)
+            npx tsc
+     * Run the compiler (globally)
+            tsc
+
+- run the file 
+        * npx tsc  means all files in src folder will be complied to js file and put to the dist directory
+        * npx tsc x.ts means js file create withinthe same directory of ts file
+
